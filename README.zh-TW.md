@@ -3,7 +3,7 @@
 叫窩可樂喵！在中國大陸叫司棋可樂，在海外叫 sqkl520、sqcola，你應該會搜到我的！
 11 年生人，初二下（2025 年 3 月）註冊 GitHub 喵喵喵！
 
-<sub><a href="README.md">简体中文</a> · <b>繁體中文</b> · <a href="README.ja.md">日本語</a> · <a href="README.en.md">English</a></sub>
+<sub><a href="README.zh-CN.md">简体中文</a> · <b>繁體中文</b> · <a href="README.ja.md">日本語</a> · <a href="README.md">English</a></sub>
 
 ---
 

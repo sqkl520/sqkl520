@@ -3,7 +3,7 @@
 コーラって呼んでにゃ！中国国内では「司棋可乐」、海外では sqkl520 か sqcola って名前でやってるよ。たぶん見つけられるはず！
 2011 年生まれ、中2の3学期（2025 年 3 月）に GitHub を始めたにゃにゃにゃ！
 
-<sub><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>日本語</b> · <a href="README.en.md">English</a></sub>
+<sub><a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>日本語</b> · <a href="README.md">English</a></sub>
 
 ---
 

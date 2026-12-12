@@ -7,7 +7,13 @@ const { makeBadge } = require('./make-badge.js');
 const USER = 'sqkl520';
 const ROOT = __dirname;
 const README = path.join(ROOT, 'README.md');
-const README_EN = path.join(ROOT, 'README.en.md');
+// 四种语言版本都带数据徽章，一起更新
+const READMES = [
+  README,
+  path.join(ROOT, 'README.zh-CN.md'),
+  path.join(ROOT, 'README.zh-TW.md'),
+  path.join(ROOT, 'README.ja.md'),
+];
 const START = '<!-- STATS:START -->';
 const END = '<!-- STATS:END -->';
 
@@ -131,9 +137,9 @@ function buildBlock(stats) {
       END.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
   );
 
-  // 中英文两版同步更新，避免数字不一致
+  // 各语言版本同步更新，避免数字不一致
   let changed = false;
-  for (const file of [README, README_EN]) {
+  for (const file of READMES) {
     if (!fs.existsSync(file)) continue;
     const content = fs.readFileSync(file, 'utf8');
     if (!content.includes(START) || !content.includes(END)) {

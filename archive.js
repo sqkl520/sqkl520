@@ -28,7 +28,7 @@ const target = path.join(ARCHIVE, dirName);
 fs.mkdirSync(target, { recursive: true });
 
 // 复制主要文件
-const files = ['README.md', 'README.en.md'];
+const files = ['README.md', 'README.zh-CN.md', 'README.zh-TW.md', 'README.ja.md'];
 for (const f of files) {
   const src = path.join(ROOT, f);
   if (fs.existsSync(src)) fs.copyFileSync(src, path.join(target, f));
@@ -52,7 +52,7 @@ if (fs.existsSync(badgeSrc)) {
 const meta = `# 版本存档：${dirName}
 
 - 归档时间：${now.toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai' })}
-${tag ? `- 版本标签：${tag}\n` : ''}- 内容：当时的 README（中/英）、bio、数据徽章
+${tag ? `- 版本标签：${tag}\n` : ''}- 内容：当时的 README（四种语言）、bio、数据徽章
 
 这一份是当时的快照，不会随主页更新而改变。
 `;
