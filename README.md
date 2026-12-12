@@ -3,7 +3,7 @@
 叫窝可乐喵！国内昵称为司棋可乐，外网为sqkl520、sqcola，你应该会搜到我的！
 11 年生人，初二下（2025 年 3 月）注册 GitHub 喵喵喵！
 
-<sub><b>中文</b> · <a href="README.en.md">English</a></sub>
+<sub><b>简体中文</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.en.md">English</a></sub>
 
 ---
 

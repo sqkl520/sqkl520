@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="20" role="img" aria-label="サーバーWiki: 星穹幻境肥皂">
+  <title>サーバーWiki: 星穹幻境肥皂</title>
+  <g shape-rendering="crispEdges">
+    <rect width="78" height="20" fill="#555"/>
+    <rect x="78" width="76" height="20" fill="#2F81F7"/>
+  </g>
+  
+  <g font-family="Verdana,'DejaVu Sans',Geneva,sans-serif" font-size="11" text-anchor="middle">
+    <text x="39.00" y="15" fill="#010101" fill-opacity=".35">サーバーWiki</text>
+    <text x="39.00" y="14" fill="#fff">サーバーWiki</text>
+    <text x="116" y="15" fill="#010101" fill-opacity=".35">星穹幻境肥皂</text>
+    <text x="116" y="14" fill="#fff">星穹幻境肥皂</text>
+  </g>
+</svg>

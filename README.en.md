@@ -3,7 +3,7 @@
 Call me Cola, meow! On Chinese platforms I go by 司棋可乐; elsewhere I'm sqkl520 or sqcola — you should be able to find me!
 Born in 2011, joined GitHub in grade 8, meow meow meow!
 
-<sub><a href="README.md">中文</a> · <b>English</b></sub>
+<sub><a href="README.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <b>English</b></sub>
 
 ---
 
